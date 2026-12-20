@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telebirr receipt check</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Telebirr receipt check</h1>
+  <p class="sub">Enter the transaction code from the receipt or SMS.</p>
+
+  <div>
+    <label for="code">Transaction code</label>
+    <input id="code" autocomplete="off" autocapitalize="characters" placeholder="DLD3I9CLOJ">
+
+    <label for="amount">Expected amount <span class="hint">(optional, in birr)</span></label>
+    <input id="amount" inputmode="decimal" placeholder="200">
+
+    <button id="go" type="button">Check receipt</button>
+  </div>
+
+  <div id="out" aria-live="polite"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
